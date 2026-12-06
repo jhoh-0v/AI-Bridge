@@ -29,3 +29,6 @@
 # OS metadata
 **/.DS_Store
 **/Thumbs.db
+
+# Intermediate editing captures, source files, and session evidence
+/발표자료/작업원본/
